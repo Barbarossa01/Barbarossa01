@@ -1,6 +1,6 @@
 <h1 align="center">Muhammad Zain Din</h1>
 
-<p align="center"><b>Cybersecurity &nbsp;·&nbsp; Cloud &nbsp;·&nbsp; Network Automation</b><br>Gdańsk, Poland</p>
+<p align="center"><b>Cybersecurity &nbsp;·&nbsp; Cloud &nbsp;·&nbsp; Network Automation</b><br>Poland</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-zaindin/"><img src="https://img.shields.io/badge/LinkedIn-muhammad--zaindin-0A66C2?style=flat-square" alt="LinkedIn"></a>
